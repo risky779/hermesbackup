@@ -1,0 +1,10 @@
+#!/bin/sh
+MSG_FILE="$1"
+MSG=$(sed -n '1p' "$MSG_FILE")
+if echo "$MSG" | grep -qE '^\[(TRACK-A|TRACK-B|TRACK-C|MAIN)\] .+'; then
+  exit 0
+else
+  echo "\ucee4\ubc0b \uba54\uc2dc\uc9c0 \ud615\uc2dd \uc624\ub958: \uba54\uc2dc\uc9c0\ub294 '[TRACK-A] \uc124\uba85' \ub610\ub294 '[TRACK-B] \uc124\uba85' \ub610\ub294 '[TRACK-C] \uc124\uba85' \ub610\ub294 '[MAIN] \uc124\uba85' \ud615\uc2dd\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4." >&2
+  echo "\uc608: '[TRACK-A] \ub17c\ubb38 \ucd08\uc548 1\uc7a5 \ucd94\uac00'" >&2
+  exit 1
+fi

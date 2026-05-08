@@ -1,0 +1,14 @@
+# Ignore sensitive and large files
+memory/
+*.log
+*.env
+*.key
+*.pem
+credentials*
+config*.yaml
+secrets/
+node_modules/
+venv/
+.env
+.DS_Store
+__pycache__/
